@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Digichat 地獄スキン for Mattermost",
+  "short_name": "地獄スキン",
+  "version": "0.1.1",
+  "description": "mm.digicre.net のMattermostを、Digichat「地獄 Design System」の見た目と動きに変えます。",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "地獄スキンの設定" },
+  "content_scripts": [
+    {
+      "matches": ["https://mm.digicre.net/*"],
+      "css": ["css/fonts.css", "css/theme.css", "css/layout.css", "css/parts.css", "css/overlay.css", "css/boot.css", "css/member.css"],
+      "js": ["js/core.js", "js/frame.js", "js/motion.js", "js/boot.js", "js/member.js", "js/main.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

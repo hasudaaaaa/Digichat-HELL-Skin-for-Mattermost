@@ -1,0 +1,29 @@
+/* 起動ターミナル */
+html.jgk #jgk-bt{position:fixed;inset:0;overflow:hidden;pointer-events:auto;cursor:pointer;background:#01050a;color:#fff;font:500 14px/1.6 Orbitron,"Zen Kaku Gothic New",sans-serif;text-align:left;letter-spacing:normal;user-select:none;--c0:#00b0f0;--c1:#d6f6ff;--c2:#7fdcff;z-index:20}
+html.jgk #jgk-bt *,html.jgk #jgk-bt *::before,html.jgk #jgk-bt *::after{box-sizing:border-box;min-width:0}
+html.jgk #jgk-bt :where(div,p,span,b,i,u,em,small,strong,canvas){margin:0;padding:0;border:0;font:inherit;color:inherit;text-decoration:none;line-height:inherit}
+html.jgk #jgk-bt .jgk-bt-fit{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+html.jgk #jgk-bt .jgk-bt-tm{width:720px;color:var(--c2)}
+html.jgk #jgk-bt .jgk-bt-th{display:flex;justify-content:space-between;border:dashed #00b0f0b0;border-width:1px 0;padding:9px 2px;margin-bottom:16px;font-weight:700;font-size:13px;line-height:18px;letter-spacing:.08em}
+html.jgk #jgk-bt canvas{display:block;width:720px;height:324px;max-width:none;background:#010810;box-shadow:0 0 40px #00b0f038}
+html.jgk #jgk-bt .jgk-bt-bar{position:relative;height:26px;margin-top:12px;background:#032a40;overflow:hidden}
+html.jgk #jgk-bt .jgk-bt-bar u{position:absolute;inset:0;background:var(--c1);box-shadow:0 0 18px var(--c0);transform-origin:0 50%;transform:scaleX(0);transition:transform .18s steps(4)}
+html.jgk #jgk-bt .jgk-bt-bar b{position:absolute;right:10px;top:0;font-weight:700;font-size:13px;line-height:26px;color:#fff;mix-blend-mode:difference}
+html.jgk #jgk-bt .jgk-bt-cmd{height:236px;border:1px dashed #00b0f0b0;border-top:0;padding:16px 18px 0;font-weight:500;font-size:15px;line-height:23px}
+html.jgk #jgk-bt .jgk-bt-cmd p{display:flex;align-items:baseline;gap:10px;white-space:nowrap;color:var(--c1)}
+html.jgk #jgk-bt .jgk-bt-cmd i{font-style:normal;color:var(--c0)}
+html.jgk #jgk-bt .jgk-bt-cmd em{flex:1;height:1px;opacity:0;background:repeating-linear-gradient(90deg,var(--c0) 0 2px,#0000 2px 7px);transform:translateY(-4px)}
+html.jgk #jgk-bt .jgk-bt-cmd .jgk-bt-ok em{opacity:.8}
+html.jgk #jgk-bt .jgk-bt-cmd b{font-weight:700;color:var(--c0)}
+html.jgk #jgk-bt .jgk-bt-cmd .jgk-bt-ty span::after{content:"";display:inline-block;width:9px;height:14px;margin-left:4px;background:var(--c1);vertical-align:-1px}
+html.jgk #jgk-bt .jgk-bt-wl{display:flex;align-items:baseline;gap:14px;margin-top:12px;color:var(--c1);animation:jgk-bt-wlc .5s steps(5) both}
+html.jgk #jgk-bt .jgk-bt-wl small{font-size:15px;color:var(--c2)}
+html.jgk #jgk-bt .jgk-bt-wl strong{font-size:30px;line-height:38px;font-weight:700;white-space:nowrap;text-shadow:0 0 18px var(--c0)}
+html.jgk #jgk-bt .jgk-bt-wl strong::after{content:"";display:inline-block;width:15px;height:26px;margin-left:8px;background:var(--c1);vertical-align:-3px;animation:jgk-bt-bk .7s steps(2) infinite}
+html.jgk #jgk-bt .jgk-bt-tf{display:flex;justify-content:space-between;margin-top:12px;font-weight:500;font-size:12px;line-height:18px;color:var(--c2)}
+html.jgk #jgk-bt.jgk-bt-cl{animation:jgk-bt-off .3s ease-in forwards}
+html.jgk #jgk-bt.jgk-bt-fade{opacity:0;transition:opacity .2s}
+html.jgk #jgk-bt.jgk-bt-hush *,html.jgk #jgk-bt.jgk-bt-hush *::after{animation:none!important;transition:none!important}
+@keyframes jgk-bt-wlc{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes jgk-bt-bk{50%{opacity:.35}}
+@keyframes jgk-bt-off{0%{transform:none}60%{transform:scale(1.05,.012);opacity:1}100%{transform:scale(0,.004);opacity:0}}
