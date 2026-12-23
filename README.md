@@ -72,6 +72,10 @@ Digichat（`mm.digicre.net`）のMattermostを、「地獄 Design System」の�
 
 [Issues](https://github.com/hasudaaaaa/Digichat-HELL-Skin-for-Mattermost/issues) に、どの画面で何が起きたかを書いてください。だれでも見られる場所なので、スクリーンショットに名前や投稿が写らないようにしてください。
 
+## クレジット
+
+元になったデザインとプロトタイプの制作: [@SabakanT24](https://x.com/SabakanT24)
+
 <details>
 <summary>開発する人向け</summary>
 
